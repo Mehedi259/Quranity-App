@@ -1,0 +1,23 @@
+<svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g filter="url(#filter0_i_26012_9536)">
+<path d="M0 14C0 6.26801 6.26801 0 14 0H22C29.732 0 36 6.26801 36 14V22C36 29.732 29.732 36 22 36H14C6.26801 36 0 29.732 0 22V14Z" fill="url(#paint0_linear_26012_9536)"/>
+<path d="M18 13.8334V25.5" stroke="#F4F4F4" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10.5 23C10.2789 23 10.067 22.9122 9.9107 22.7559C9.75442 22.5996 9.66663 22.3877 9.66663 22.1667V11.3333C9.66663 11.1123 9.75442 10.9004 9.9107 10.7441C10.067 10.5878 10.2789 10.5 10.5 10.5H14.6666C15.5507 10.5 16.3985 10.8512 17.0236 11.4763C17.6488 12.1014 18 12.9493 18 13.8333C18 12.9493 18.3511 12.1014 18.9763 11.4763C19.6014 10.8512 20.4492 10.5 21.3333 10.5H25.5C25.721 10.5 25.9329 10.5878 26.0892 10.7441C26.2455 10.9004 26.3333 11.1123 26.3333 11.3333V22.1667C26.3333 22.3877 26.2455 22.5996 26.0892 22.7559C25.9329 22.9122 25.721 23 25.5 23H20.5C19.8369 23 19.201 23.2634 18.7322 23.7322C18.2634 24.2011 18 24.837 18 25.5C18 24.837 17.7366 24.2011 17.2677 23.7322C16.7989 23.2634 16.163 23 15.5 23H10.5Z" stroke="#F4F4F4" stroke-width="1.66667" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<filter id="filter0_i_26012_9536" x="0" y="0" width="36" height="38" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="2"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.05 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_26012_9536"/>
+</filter>
+<linearGradient id="paint0_linear_26012_9536" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00BC7D"/>
+<stop offset="1" stop-color="#009966"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,162 @@
+Analyzing quranity_running...                                   
+
+   info • Use 'const' with the constructor to improve performance • lib/app/routes/app_routes.dart:224:19 • prefer_const_constructors
+   info • Don't invoke 'print' in production code • lib/core/localization/language_controller.dart:41:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/core/localization/language_controller.dart:85:7 • avoid_print
+   info • Parameter 'message' could be a super parameter • lib/core/network/app_exceptions.dart:12:9 • use_super_parameters
+   info • Parameter 'message' could be a super parameter • lib/core/network/app_exceptions.dart:17:9 • use_super_parameters
+   info • Parameter 'message' could be a super parameter • lib/core/network/app_exceptions.dart:22:9 • use_super_parameters
+   info • Parameter 'message' could be a super parameter • lib/core/network/app_exceptions.dart:27:9 • use_super_parameters
+   info • Parameter 'message' could be a super parameter • lib/core/network/app_exceptions.dart:32:9 • use_super_parameters
+   info • Parameter 'message' could be a super parameter • lib/core/network/app_exceptions.dart:38:9 • use_super_parameters
+   info • Parameter 'message' could be a super parameter • lib/core/network/app_exceptions.dart:45:9 • use_super_parameters
+   info • Statements in a for should be enclosed in a block • lib/core/network/dio_client.dart:326:31 • curly_braces_in_flow_control_structures
+   info • Statements in a for should be enclosed in a block • lib/core/network/dio_client.dart:334:31 • curly_braces_in_flow_control_structures
+warning • The declaration '_handleVideoNotification' isn't referenced • lib/core/services/notification_service.dart:681:16 • unused_element
+   info • The file name 'InitialBinding.dart' isn't a lower_case_with_underscores identifier • lib/core/services/screen_security_service/Initial_Binding/InitialBinding.dart:1:1 • file_names
+   info • The file name 'Middleware.dart' isn't a lower_case_with_underscores identifier • lib/core/services/screen_security_service/Middleware/Middleware.dart:1:1 • file_names
+   info • The file name 'Qalam_AI_Screen .dart' isn't a lower_case_with_underscores identifier • lib/features/MuslimAIScreen/Qalam_AI_Screen .dart:1:1 • file_names
+   info • Use 'const' with the constructor to improve performance • lib/features/MuslimAIScreen/Qalam_AI_Screen .dart:41:28 • prefer_const_constructors
+   info • Unnecessary override • lib/features/MuslimAIScreen/chat_Screen/chat_controller.dart:60:8 • unnecessary_overrides
+   info • Use 'const' with the constructor to improve performance • lib/features/MuslimAIScreen/chat_Screen/chat_controller.dart:229:20 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/MuslimAIScreen/chat_Screen/chat_screen.dart:95:27 • prefer_const_constructors
+   info • The file name 'Quran_List_View.dart' isn't a lower_case_with_underscores identifier • lib/features/Quran/Quran_List_View.dart:1:1 • file_names
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/all_shorts.dart:117:32 • prefer_const_constructors
+   info • The type name 'all_shorts' isn't an UpperCamelCase identifier • lib/features/ShortsScreen/all_shorts.dart:312:7 • camel_case_types
+   info • The imported package 'path_provider' isn't a dependency of the importing package • lib/features/ShortsScreen/shorts_controller.dart:7:8 • depend_on_referenced_packages
+   info • Statements in an if should be enclosed in a block • lib/features/ShortsScreen/shorts_controller.dart:388:36 • curly_braces_in_flow_control_structures
+   info • Unnecessary cascade expression • lib/features/ShortsScreen/shorts_controller.dart:545:9 • avoid_single_cascade_in_expression_statements
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_controller.dart:784:32 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_controller.dart:841:39 • prefer_const_constructors
+   info • Use 'const' literals as arguments to constructors of '@immutable' classes • lib/features/ShortsScreen/shorts_controller.dart:844:39 • prefer_const_literals_to_create_immutables
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_screen.dart:256:14 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_screen.dart:257:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_screen.dart:259:23 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_screen.dart:303:13 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_screen.dart:304:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/ShortsScreen/shorts_screen.dart:307:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/authentication/registration_screen.dart:22:21 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/authentication/registration_screen.dart:23:18 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/authentication/registration_screen.dart:24:20 • prefer_const_constructors
+   info • Statements in an if should be enclosed in a block • lib/features/authentication/signup_screen/signup_controller.dart:42:7 • curly_braces_in_flow_control_structures
+   info • Use 'const' with the constructor to improve performance • lib/features/authentication/signup_screen/signup_screen.dart:89:30 • prefer_const_constructors
+   info • Parameter 'key' could be a super parameter • lib/features/home/home_all_widgets/home_all_widgets.dart:17:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/features/home/home_all_widgets/home_all_widgets.dart:237:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/features/home/home_all_widgets/home_all_widgets.dart:359:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/features/home/home_all_widgets/home_all_widgets.dart:833:9 • use_super_parameters
+   info • Parameter 'key' could be a super parameter • lib/features/home/home_all_widgets/home_all_widgets.dart:907:9 • use_super_parameters
+   info • Use 'const' with the constructor to improve performance • lib/features/home/home_all_widgets/home_all_widgets.dart:923:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/home_all_widgets/home_all_widgets.dart:933:15 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/home_all_widgets/home_all_widgets.dart:933:52 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/home_all_widgets/home_all_widgets.dart:1005:16 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/home_screen.dart:103:28 • prefer_const_constructors
+   info • The file name 'Menu_Drawer_Screen.dart' isn't a lower_case_with_underscores identifier • lib/features/home/menu_drawer_Screen/Menu_Drawer_Screen.dart:1:1 • file_names
+   info • Use 'const' with the constructor to improve performance • lib/features/home/menu_drawer_Screen/Menu_Drawer_Screen.dart:65:25 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/menu_drawer_Screen/menu_drawer_widgets.dart:63:36 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/menu_drawer_Screen/menu_drawer_widgets.dart:65:43 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/home/menu_drawer_Screen/menu_drawer_widgets.dart:161:25 • prefer_const_constructors
+   info • The file name 'RateAppDialog.dart' isn't a lower_case_with_underscores identifier • lib/features/settings/RateAppDialog/RateAppDialog.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code • lib/features/settings/RateAppDialog/RateAppDialog.dart:168:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/contract_screen/contact_controller.dart:20:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/contract_screen/contact_controller.dart:80:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/contract_screen/contact_controller.dart:96:5 • avoid_print
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/Support/contract_screen/contract_screen.dart:227:28 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/Support/contract_screen/contract_screen.dart:229:35 • prefer_const_constructors
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/help_faq_screen/faq_controller.dart:16:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/help_faq_screen/faq_controller.dart:38:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/support_controller.dart:9:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/support_controller.dart:18:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/support_controller.dart:31:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/Support/support_controller.dart:41:5 • avoid_print
+   info • The file name 'account-controller.dart' isn't a lower_case_with_underscores identifier • lib/features/settings/account/account-controller.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code • lib/features/settings/account/account-controller.dart:149:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/account/account-controller.dart:154:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/account/account_binding.dart:17:5 • avoid_print
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/change_password/change_password.dart:214:20 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/change_password/change_password.dart:216:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/edit_profile_screen.dart:131:41 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/edit_profile_screen.dart:132:26 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/edit_profile_screen.dart:134:33 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/edit_profile_screen.dart:161:31 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/edit_profile_screen.dart:320:20 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/edit_profile_screen.dart:322:27 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/profile_detail_screen.dart:59:39 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/profile_detail_screen.dart:154:56 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/settings/account/edit_profile/profile_detail_screen.dart:156:63 • prefer_const_constructors
+   info • Don't invoke 'print' in production code • lib/features/settings/account/subscription_screen/subscription_controller.dart:25:5 • avoid_print
+   info • Use interpolation to compose strings and values • lib/features/settings/account/subscription_screen/subscription_controller.dart:110:17 • prefer_interpolation_to_compose_strings
+   info • Don't invoke 'print' in production code • lib/features/settings/account/subscription_screen/subscription_controller.dart:203:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/account/subscription_screen/subscription_controller.dart:212:7 • avoid_print
+   info • The file name 'user-data-deletion_instructions.dart' isn't a lower_case_with_underscores identifier • lib/features/settings/legal_screen/user-data-deletion_instructions/user-data-deletion_instructions.dart:1:1 • file_names
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:36:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:38:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:54:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:64:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:74:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:86:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:88:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:115:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:133:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:135:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:146:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:167:9 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/Notifications/notifications_controller.dart:170:7 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/settings_controller.dart:32:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/settings_controller.dart:128:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/settings/settings/settings_controller.dart:266:5 • avoid_print
+   info • Don't invoke 'print' in production code • lib/features/splash_screen/onboarding_binding/onboarding_binding.dart:11:5 • avoid_print
+   info • Unnecessary override • lib/features/splash_screen/onboarding_controller.dart:35:8 • unnecessary_overrides
+   info • Don't invoke 'print' in production code • lib/features/splash_screen/onboarding_controller.dart:47:5 • avoid_print
+   info • Statements in an if should be enclosed in a block • lib/features/stories_screen/playing_videos/playing_videos.dart:83:15 • curly_braces_in_flow_control_structures
+   info • Use 'const' with the constructor to improve performance • lib/features/stories_screen/playing_videos/playing_videos.dart:521:22 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/features/stories_screen/playing_videos/playing_videos.dart:524:22 • prefer_const_constructors
+   info • The file name 'customPrimaryButton.dart' isn't a lower_case_with_underscores identifier • lib/widgets/customPrimaryButton.dart:1:1 • file_names
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_button.dart:48:26 • prefer_const_constructors
+   info • Use 'const' for final variables initialized to a constant value • lib/widgets/custom_navigation_bar.dart:95:5 • prefer_const_declarations
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_navigation_bar.dart:174:5 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_navigation_bar.dart:175:5 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_navigation_bar.dart:176:5 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_navigation_bar.dart:177:5 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_navigation_bar.dart:178:5 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_otp/generic_otp_screen.dart:118:42 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/widgets/custom_text_field.dart:77:25 • prefer_const_constructors
+   info • Unnecessary instance of 'Container' • lib/widgets/loading_overlay.dart:32:24 • avoid_unnecessary_containers
+   info • Use 'const' with the constructor to improve performance • lib/widgets/loading_overlay.dart:37:30 • prefer_const_constructors
+   info • Use 'const' with the constructor to improve performance • lib/widgets/loading_overlay.dart:39:37 • prefer_const_constructors
+   info • Don't invoke 'print' in production code • test_hadith_api.dart:27:9 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api.dart:29:9 • avoid_print
+   info • Use 'const' for final variables initialized to a constant value • test_hadith_api.dart:36:5 • prefer_const_declarations
+   info • Don't invoke 'print' in production code • test_hadith_api.dart:45:9 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api.dart:46:49 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api.dart:50:5 • avoid_print
+   info • Use 'const' for final variables initialized to a constant value • test_hadith_api2.dart:9:3 • prefer_const_declarations
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:11:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:16:5 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:24:7 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:28:29 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:34:5 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:38:7 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:39:7 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:51:7 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:54:5 • avoid_print
+   info • Use 'const' for final variables initialized to a constant value • test_hadith_api2.dart:58:3 • prefer_const_declarations
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:60:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:65:5 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:68:5 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:71:7 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:72:7 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api2.dart:75:5 • avoid_print
+   info • Use 'const' for final variables initialized to a constant value • test_hadith_api3.dart:8:3 • prefer_const_declarations
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:9:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:18:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:19:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:23:5 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:24:5 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:37:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:41:5 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:45:3 • avoid_print
+   info • Use 'const' for final variables initialized to a constant value • test_hadith_api3.dart:46:3 • prefer_const_declarations
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:55:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:56:3 • avoid_print
+   info • Don't invoke 'print' in production code • test_hadith_api3.dart:69:5 • avoid_print
+
